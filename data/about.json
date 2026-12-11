@@ -1,0 +1,34 @@
+{
+ "region": "충북 진천군 진천읍",
+ "nameEn": "Woosuk University Jincheon Campus",
+ "added": "2026-12-11",
+ "rank": 358,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "KOREATECH",
+   "campus": "한국기술교육대학교",
+   "km": 16.6
+  },
+  {
+   "code": "KNUT-JEUNGPYEONG",
+   "campus": "국립한국교통대학교 증평캠퍼스",
+   "km": 18.6
+  },
+  {
+   "code": "CHSU",
+   "campus": "충북보건과학대학교",
+   "km": 18.9
+  },
+  {
+   "code": "CJU",
+   "campus": "청주대학교",
+   "km": 21.7
+  },
+  {
+   "code": "BU",
+   "campus": "백석대학교",
+   "km": 22.5
+  }
+ ]
+}
